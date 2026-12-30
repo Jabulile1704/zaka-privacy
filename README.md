@@ -13,6 +13,7 @@ does not receive it.**
 - **Expenses:** amount, category, date and any note you add.
 - **Loyalty cards:** store name, card number, barcode type and how the card
   is displayed.
+- **Budgets:** the category and monthly amount you set.
 - **Preferences:** such as which chart you last chose on the Insights screen.
 
 There is no account to create. Zaka is not meant for bank or credit card
@@ -21,7 +22,7 @@ numbers, so please do not store them in it.
 ## What the app does not do
 
 Zaka has no advertising, analytics or tracking. It does not send your
-expenses or cards to the developer, and the developer does not sell or share
+expenses, budgets or cards to the developer, and the developer does not sell or share
 your data with anyone.
 
 ## Camera
@@ -49,7 +50,7 @@ GitHub, which has its own privacy policy.
 
 ## Deleting your data
 
-You can delete any expense or card in the app. Deleting Zaka removes its data
+You can delete any expense, budget or card in the app. Deleting Zaka removes its data
 from your iPhone. Copies in backups, or in files you have exported, remain
 until you delete those too.
 
