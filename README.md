@@ -31,11 +31,19 @@ If you choose to scan a card, Zaka uses the camera to read the barcode. It
 does not save photos or video. You can type the number instead, and you can
 turn camera access off at any time in the iPhone's Settings.
 
+## App lock
+
+If you turn on the app lock, Face ID and Touch ID are handled by your iPhone.
+Zaka never sees your face or fingerprint.
+
 ## When data can leave your iPhone
 
-- **Backups.** If you back up your iPhone to iCloud or a computer, Zaka's
+- **iPhone backups.** If you back up your iPhone to iCloud or a computer, Zaka's
   data may be included. Those backups are controlled by you and, for iCloud,
   handled by Apple under its own privacy policy.
+- **Zaka backups.** If you make a backup in Zaka's settings, Zaka saves a file
+  with your expenses, cards and budgets where you choose. It is not encrypted
+  and contains your full card numbers.
 - **Exports.** If you export your expenses or loyalty cards as a CSV file, the
   file goes wherever you choose to send or save it. A card export contains
   your full card numbers.
