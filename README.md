@@ -44,9 +44,8 @@ Zaka never sees your face or fingerprint.
 - **Zaka backups.** If you make a backup in Zaka's settings, Zaka saves a file
   with your expenses, cards and budgets where you choose. It is not encrypted
   and contains your full card numbers.
-- **Exports.** If you export your expenses or loyalty cards as a CSV file, the
-  file goes wherever you choose to send or save it. A card export contains
-  your full card numbers.
+- **Exports.** If you export your loyalty cards as a CSV file, the file goes
+  wherever you choose to send or save it. It contains your full card numbers.
 
 ## If you contact support
 
