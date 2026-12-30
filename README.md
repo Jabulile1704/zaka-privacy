@@ -35,8 +35,9 @@ turn camera access off at any time in the iPhone's Settings.
 - **Backups.** If you back up your iPhone to iCloud or a computer, Zaka's
   data may be included. Those backups are controlled by you and, for iCloud,
   handled by Apple under its own privacy policy.
-- **Exports.** If you export your expenses as a CSV file, the file goes
-  wherever you choose to send or save it.
+- **Exports.** If you export your expenses or loyalty cards as a CSV file, the
+  file goes wherever you choose to send or save it. A card export contains
+  your full card numbers.
 
 ## If you contact support
 
